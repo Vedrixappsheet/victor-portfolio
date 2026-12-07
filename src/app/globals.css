@@ -1186,3 +1186,15 @@ button,
     scale: none;
   }
 }
+
+/* iPhone and iPad browsers all use Safari's engine, which can leave skipped
+   sections blank. There every section is always drawn in full. */
+@supports (-webkit-touch-callout: none) {
+  .card,
+  .more,
+  .svc,
+  .contact-grid {
+    content-visibility: visible;
+    contain-intrinsic-size: none;
+  }
+}

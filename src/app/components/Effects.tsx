@@ -17,6 +17,12 @@ export function Effects() {
         if (s.offsetTop <= y) current = `#${s.id}`;
       });
       links.forEach((a) => a.classList.toggle("on", a.getAttribute("href") === current));
+      // Safety net: near the end of the page nothing may stay hidden waiting
+      // for its entrance, whatever the browser reported.
+      const doc = document.documentElement;
+      if (window.scrollY + window.innerHeight > doc.scrollHeight - 600) {
+        document.querySelectorAll(".rv:not(.rv-in)").forEach((el) => el.classList.add("rv-in"));
+      }
     };
     onScroll();
     // Section links: sections further down are sized by estimate until they are
