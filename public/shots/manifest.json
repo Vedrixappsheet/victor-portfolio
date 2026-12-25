@@ -42,5 +42,25 @@
   "rant-passport": {
     "file": "rant-passport.jpg",
     "kind": "web"
+  },
+  "atlantis-property-solutions": {
+    "file": "atlantis-property-solutions.jpg",
+    "kind": "web"
+  },
+  "epoxy-flooring-near-me": {
+    "file": "epoxy-flooring-near-me.jpg",
+    "kind": "web"
+  },
+  "studybot": {
+    "file": "studybot.jpg",
+    "kind": "web"
+  },
+  "28th-gate": {
+    "file": "28th-gate.jpg",
+    "kind": "web"
+  },
+  "campaign-orchestrator": {
+    "file": "campaign-orchestrator.jpg",
+    "kind": "web"
   }
 }
