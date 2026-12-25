@@ -55,6 +55,13 @@ export const projects = [
     href: "https://no-spoil.com/",
   },
   {
+    tag: "FINTECH · LIVE",
+    name: "SYNVERA",
+    desc: "Landing page for a capital and investment intelligence platform, built from the client's own design, with a platform assessment and roadmap and the domains connected for both the marketing site and the app.",
+    stack: ["Lovable", "Supabase · Domains"],
+    href: "https://synvera.org/",
+  },
+  {
     tag: "RESTORATION · LIVE",
     name: "Atlantis Property Solutions",
     desc: "Website for a property restoration and repair company that coordinates a nationwide contractor network, with service pages, a request-service flow and a section for insurance carriers.",
@@ -185,6 +192,34 @@ export const projects = [
     name: "Upper Room Learning",
     desc: "Bible devotion site built around daily time in the Word, helping people grow their relationship with God, themselves and others, with Meta Pixel tracking for campaigns.",
     stack: ["Replit", "Meta Pixel"],
+    href: null,
+  },
+  {
+    tag: "WEBSITES",
+    name: "Agency Website Builds",
+    desc: "A 30-day run building Lovable websites for an agency from its client intake forms, with content, image and video edits on its existing sites. Delivered.",
+    stack: ["Lovable", "GitHub"],
+    href: null,
+  },
+  {
+    tag: "OWN PRODUCT",
+    name: "Outreach Engine",
+    desc: "My own lead generation app. Choose the kind of leads and a country, state and city, and it finds them, checks each lead's site for issues, writes a personalised message and exports a CSV. Each team member has their own login and leads.",
+    stack: ["Supabase · Gemini", "Vercel"],
+    href: null,
+  },
+  {
+    tag: "OWN PRODUCT",
+    name: "Book Scout",
+    desc: "My own lead generation app for book services. Pick a country and the kind of books, and it finds self-published authors and small publishers, reviews their books and produces a CSV with the outreach messages already written.",
+    stack: ["Supabase · Gemini", "Vercel"],
+    href: null,
+  },
+  {
+    tag: "MOBILE",
+    name: "Android App Release",
+    desc: "Finished a client's Android app and took it through upload to Google Play.",
+    stack: ["Android", "Google Play"],
     href: null,
   },
   {

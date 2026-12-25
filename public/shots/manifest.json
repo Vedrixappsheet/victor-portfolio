@@ -62,5 +62,9 @@
   "campaign-orchestrator": {
     "file": "campaign-orchestrator.jpg",
     "kind": "web"
+  },
+  "synvera": {
+    "file": "synvera.jpg",
+    "kind": "web"
   }
 }
